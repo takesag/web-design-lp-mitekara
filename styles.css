@@ -59,6 +59,8 @@ html {
   scroll-padding-top: calc(var(--header-h) + 20px);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -69,7 +71,16 @@ body {
   color: var(--ink);
   background: var(--bg);
   font-feature-settings: "palt" 1;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
+  overscroll-behavior-x: none;
+}
+
+main,
+section,
+header,
+footer {
+  max-width: 100%;
 }
 
 img {
@@ -637,11 +648,20 @@ body.is-locked .floating-line-dock {
 /* First-glance proof badges */
 .first-glance-badges {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 18px;
+}
+
+.fg-row-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 8px;
+  max-width: 100%;
 }
 
 .fg-badge {
@@ -753,8 +773,9 @@ body.is-locked .floating-line-dock {
 .carousel-viewport-shell {
   position: relative;
   z-index: 2;
-  margin-inline: calc(50% - 50vw);
-  width: 100vw;
+  margin-inline: -20px;
+  width: calc(100% + 40px);
+  overflow: hidden;
 }
 
 .carousel-track {
@@ -765,8 +786,9 @@ body.is-locked .floating-line-dock {
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
   -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
   scrollbar-width: none;
-  padding: 18px calc(50vw - min(375px, 42vw)) 34px;
+  padding: 18px calc(50% - min(375px, 42%)) 34px;
   cursor: grab;
 }
 
@@ -1704,6 +1726,7 @@ body.is-locked .floating-line-dock {
    ========================================================================== */
 .comparison-wrap {
   overflow-x: auto;
+  overscroll-behavior-x: contain;
   border-radius: var(--radius-lg);
   border: 1px solid var(--dark-border);
   background: var(--dark-surface);
@@ -3008,9 +3031,20 @@ body.is-locked .floating-line-dock {
     margin-bottom: 12px;
   }
 
+  .fg-row-top {
+    gap: 5px;
+    width: 100%;
+  }
+
   .fg-badge {
-    padding: 4px 10px;
-    font-size: 0.72rem;
+    padding: 5px 9px;
+    font-size: clamp(0.65rem, 2.9vw, 0.74rem);
+    white-space: nowrap;
+  }
+
+  .fg-badge-rating {
+    padding: 5px 12px;
+    font-size: 0.74rem;
   }
 
   .hero-headline {
@@ -3061,11 +3095,11 @@ body.is-locked .floating-line-dock {
 
   .carousel-track {
     gap: 12px;
-    padding: 8px 7vw 22px;
+    padding: 8px 7% 22px;
   }
 
   .carousel-slide {
-    flex: 0 0 86vw;
+    flex: 0 0 86%;
     transform: scale(0.95);
     opacity: 0.72;
   }
