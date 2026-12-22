@@ -9,11 +9,11 @@
   <link rel="icon" type="image/svg+xml" href="./assets/images/brand-logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
   <link rel="stylesheet" href="./gallery.css" />
 </head>
-<body class="is-locked">
+<body class="is-locked gallery-hotel-theme">
   <!-- Shared Password Gate (auto-unlocked if unlocked on LP in same session) -->
   <div class="password-gate" id="passwordGate" role="dialog" aria-modal="true" aria-labelledby="pwGateTitle">
     <div class="pw-card">
@@ -65,24 +65,28 @@
   </header>
 
   <main>
-    <!-- Catalog Hero -->
+    <!-- Catalog Hero (Hotel-like Luxury Lookbook) -->
     <section class="catalog-hero">
+      <div class="catalog-hero-glow" aria-hidden="true"></div>
       <div class="container">
         <div class="catalog-hero-inner">
+          <p class="catalog-eyebrow">MITEKARA WEB — DESIGN ARCHIVE</p>
           <span class="catalog-pill">全40業種・デザイン見本カタログ</span>
           <h1 class="catalog-title">
-            気に入った<span class="text-accent">番号を選ぶだけ。</span><br />
-            あなた専用の無料見本を作ります
+            気に入った<span class="gold-accent">番号を選ぶだけ。</span><br />
+            あなた専用の無料見本を。
           </h1>
           <p class="catalog-lead">
-            ホテルライク系から店舗・サロン・クリニック・建築・法人まで全40パターンを掲載。<br class="pc-only" />
-            好みのデザインをタップして「この番号で依頼」を押すだけで、あなたの店名・写真に合わせた<strong>無料見本（0円）</strong>をご提案します。
+            ホテルライク系から店舗・サロン・建築・法人まで全40パターンを厳選。<br class="pc-only" />
+            お好みの番号をLINEで送るだけで、あなたの屋号・写真に合わせた<strong>無料見本（0円）</strong>をご提案します。
           </p>
 
-          <div class="catalog-howto">
-            <span><strong>①</strong> 業種から好みの雰囲気を探す</span>
-            <span><strong>②</strong> 気になる見本をタップして拡大</span>
-            <span><strong>③</strong> 番号をLINEで送るだけで無料見本作成</span>
+          <div class="catalog-steps-inline" aria-label="ご利用方法">
+            <span class="csi-item"><em>01</em> 雰囲気を選ぶ</span>
+            <span class="csi-sep" aria-hidden="true"></span>
+            <span class="csi-item"><em>02</em> タップで拡大</span>
+            <span class="csi-sep" aria-hidden="true"></span>
+            <span class="csi-item"><em>03</em> 番号をLINE送信</span>
           </div>
         </div>
       </div>
