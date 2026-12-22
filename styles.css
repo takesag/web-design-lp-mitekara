@@ -3203,7 +3203,13 @@ body.is-locked .floating-line-dock {
   .floating-line-btn {
     width: 100%;
     justify-content: center;
-    padding: 12px 18px;
+    padding: 11px 16px;
+    gap: 10px;
+  }
+
+  .floating-line-btn .fl-main {
+    font-size: clamp(0.9rem, 4.1vw, 1.02rem);
+    white-space: nowrap;
   }
 
   .fl-pulse {
