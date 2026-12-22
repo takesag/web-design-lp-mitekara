@@ -1174,6 +1174,18 @@ body.is-locked .floating-line-dock {
   box-shadow: 0 8px 20px rgba(11, 17, 32, 0.16);
 }
 
+.desktop-nav a.nav-catalog-link {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.showcase-catalog-cta {
+  margin-top: 20px;
+  text-align: center;
+}
+
 .showcase-hint {
   margin: 12px 0 0;
   text-align: center;

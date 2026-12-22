@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>全40業種デザイン見本カタログ｜MITEKARA WEB（見てから決めるホームページ作成代行）</title>
+  <meta name="description" content="MITEKARA WEBのホームページデザイン見本カタログ全40選。ホテルライク不動産・サウナ・割烹・美容室・ジム・カフェ・クリニック・建築・法人まで、気に入った番号を選ぶだけで無料見本を作成します。" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="./assets/images/brand-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./gallery.css" />
+</head>
+<body class="is-locked">
+  <!-- Shared Password Gate (auto-unlocked if unlocked on LP in same session) -->
+  <div class="password-gate" id="passwordGate" role="dialog" aria-modal="true" aria-labelledby="pwGateTitle">
+    <div class="pw-card">
+      <div class="pw-icon pw-icon-logo" aria-hidden="true">
+        <img src="./assets/images/brand-logo.svg" alt="MITEKARA WEB" width="68" height="68" />
+      </div>
+      <div class="pw-brand">MITEKARA WEB — DESIGN CATALOG</div>
+      <h1 id="pwGateTitle" class="pw-title">閲覧用パスワードを入力してください</h1>
+      <p class="pw-desc">このページはパスワードで保護されています。共有されたパスワードをご入力ください。</p>
+      <form id="pwGateForm" class="pw-form" autocomplete="off">
+        <div class="pw-input-wrap">
+          <input type="password" id="pwInput" placeholder="パスワードを入力" autocomplete="current-password" required autofocus />
+          <button type="button" class="pw-toggle" id="pwToggle" aria-label="パスワードを表示">表示</button>
+        </div>
+        <div class="pw-error" id="pwError" role="alert" aria-live="polite"></div>
+        <button type="submit" class="btn btn-primary btn-lg btn-full">カタログを表示する</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="LPトップへ戻る">
+        <span class="brand-mark brand-mark-img" aria-hidden="true">
+          <img src="./assets/images/brand-logo.svg" alt="" width="40" height="40" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-en">MITEKARA WEB</span>
+          <span class="brand-jp">見てから決めるホームページ作成代行</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="メインナビゲーション">
+        <a href="./index.html">← サービスLPトップ</a>
+        <a href="./index.html#easy-line">簡単3ステップ</a>
+        <a href="./index.html#pricing">料金・シミュレーター</a>
+        <a href="./index.html#works">公開実績</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-sm">
+          <span>無料で見本・見積もりをもらう</span>
+        </a>
+      </div>
+
+      <a href="./index.html" class="mobile-back-pill">← LPへ戻る</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Catalog Hero -->
+    <section class="catalog-hero">
+      <div class="container">
+        <div class="catalog-hero-inner">
+          <span class="catalog-pill">全40業種・デザイン見本カタログ</span>
+          <h1 class="catalog-title">
+            気に入った<span class="text-accent">番号を選ぶだけ。</span><br />
+            あなた専用の無料見本を作ります
+          </h1>
+          <p class="catalog-lead">
+            ホテルライク系から店舗・サロン・クリニック・建築・法人まで全40パターンを掲載。<br class="pc-only" />
+            好みのデザインをタップして「この番号で依頼」を押すだけで、あなたの店名・写真に合わせた<strong>無料見本（0円）</strong>をご提案します。
+          </p>
+
+          <div class="catalog-howto">
+            <span><strong>①</strong> 業種から好みの雰囲気を探す</span>
+            <span><strong>②</strong> 気になる見本をタップして拡大</span>
+            <span><strong>③</strong> 番号をLINEで送るだけで無料見本作成</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky Filter Bar + Gallery Grid -->
+    <section class="catalog-body">
+      <div class="container">
+        <div class="filter-bar-wrap">
+          <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="業種で絞り込み">
+            <button type="button" class="filter-tab is-active" data-cat="all" role="tab" aria-selected="true">すべて <span>40</span></button>
+            <button type="button" class="filter-tab" data-cat="luxury" role="tab" aria-selected="false">ホテルライク・高級</button>
+            <button type="button" class="filter-tab" data-cat="beauty" role="tab" aria-selected="false">美容・サロン・ジム</button>
+            <button type="button" class="filter-tab" data-cat="food" role="tab" aria-selected="false">飲食・カフェ</button>
+            <button type="button" class="filter-tab" data-cat="architecture" role="tab" aria-selected="false">不動産・建築・工事</button>
+            <button type="button" class="filter-tab" data-cat="business" role="tab" aria-selected="false">法人・クリニック・店舗</button>
+          </div>
+          <div class="catalog-count" id="catalogCount">表示中：<strong>40</strong>件のデザイン見本</div>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid" aria-live="polite"></div>
+
+        <!-- Bottom Conversion Strip -->
+        <div class="catalog-bottom-cta">
+          <h2>「これとこれを組み合わせたい」「別業種で見たい」も大歓迎！</h2>
+          <p>カタログにない業種や、複数デザインの良いとこ取りもすべて無料で代案デザインをご提案します。</p>
+          <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-xl">
+            LINEで無料で見本・見積もりをもらう（0円）
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <p style="margin-bottom:10px;">
+          <a href="./index.html" style="color:#93c5fd;font-weight:700;">← MITEKARA WEB サービスLPトップへ戻る</a>
+        </p>
+        <p>&copy; <span id="currentYear">2026</span> MITEKARA WEB. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Always-Visible Floating LINE CTA -->
+  <div class="floating-line-dock">
+    <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="floating-line-btn" aria-label="無料で見本・見積もりをもらう">
+      <span class="fl-pulse" aria-hidden="true"></span>
+      <span class="fl-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+        </svg>
+      </span>
+      <span class="fl-text">
+        <span class="fl-top">見本を見るまで0円</span>
+        <strong class="fl-main">無料で見本・見積もりをもらう</strong>
+      </span>
+    </a>
+  </div>
+
+  <!-- Design Lightbox Preview Modal -->
+  <div class="design-modal" id="designModal" role="dialog" aria-modal="true" aria-labelledby="dmTitle" hidden>
+    <div class="dm-backdrop" data-close-dm></div>
+    <div class="dm-card">
+      <button type="button" class="dm-close" data-close-dm aria-label="閉じる">×</button>
+      <div class="dm-image-wrap">
+        <img id="dmImg" src="" alt="" />
+      </div>
+      <div class="dm-body">
+        <div class="dm-meta">
+          <span class="dm-num" id="dmNum">No.01</span>
+          <span class="dm-cat" id="dmCat">ホテルライク・高級</span>
+        </div>
+        <h3 id="dmTitle" class="dm-title">デザインタイトル</h3>
+        <p id="dmDesc" class="dm-desc">このデザインをベースに、あなたの屋号・写真・文章に合わせて無料で代案デザインを作成します。</p>
+        <div class="dm-actions">
+          <button type="button" class="btn btn-line btn-lg btn-full" id="dmOrderLineBtn">
+            この番号をコピーしてLINEで無料見本を依頼する
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./gallery.js"></script>
+</body>
+</html>
