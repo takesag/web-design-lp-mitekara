@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>トレンドは見てから決める｜見本を見るまで0円のホームページ作成代行</title>
+  <meta name="description" content="トレンドは「見てから決める」ホームページ作成代行。見本を見るまで0円、某サイト（ココナラ）レビュー実績4.98（5段階評価）。無料見積もり時に代案デザインを提案し、購入するか選べます。低単価・ハイクオリティ・即納品。" />
+  <meta property="og:title" content="トレンドは見てから決める｜見本を見るまで0円のホームページ作成代行" />
+  <meta property="og:description" content="無料見積もり時に代案デザインを提案。見本を見るまで0円、購入するか選べます。ココナラ評価4.98・低単価・ハイクオリティ・即納品。" />
+  <meta property="og:type" content="website" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="is-locked">
+  <!-- Password Protection Gate (SHA-256 Verified Preview Lock) -->
+  <div class="password-gate" id="passwordGate" role="dialog" aria-modal="true" aria-labelledby="pwGateTitle">
+    <div class="pw-card">
+      <div class="pw-icon" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+          <rect x="4" y="11" width="16" height="10" rx="2.5" stroke="currentColor" stroke-width="2"/>
+          <path d="M8 11V7.5C8 5.29 9.79 3.5 12 3.5C14.21 3.5 16 5.29 16 7.5V11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="pw-brand">MITEKARA WEB — PRIVATE PREVIEW</div>
+      <h1 id="pwGateTitle" class="pw-title">閲覧用パスワードを入力してください</h1>
+      <p class="pw-desc">このページはパスワードで保護されています。共有されたパスワードをご入力ください。</p>
+      <form id="pwGateForm" class="pw-form" autocomplete="off">
+        <div class="pw-input-wrap">
+          <input
+            type="password"
+            id="pwInput"
+            placeholder="パスワードを入力"
+            autocomplete="current-password"
+            required
+            autofocus
+          />
+          <button type="button" class="pw-toggle" id="pwToggle" aria-label="パスワードを表示">表示</button>
+        </div>
+        <div class="pw-error" id="pwError" role="alert" aria-live="polite"></div>
+        <button type="submit" class="btn btn-primary btn-lg btn-full">LPを表示する</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Sticky Header (Always visible) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="トップへ戻る">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="4" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M8 20H16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M7.5 11.2L10.5 14L16.5 8.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-en">MITEKARA WEB</span>
+          <span class="brand-jp">見てから決めるホームページ作成代行</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="メインナビゲーション">
+        <a href="#easy-line">簡単3ステップ</a>
+        <a href="#reasons">選ばれる理由</a>
+        <a href="#works">制作実績</a>
+        <a href="#pricing">料金・見積り</a>
+        <a href="#faq">よくある質問</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="header-sub-link">
+          メール相談
+        </a>
+        <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-sm" data-line-cta>
+          <svg class="line-svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+          </svg>
+          <span>まずはLINEで無料見積もり</span>
+        </a>
+      </div>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <nav class="mobile-nav">
+        <a href="#easy-line" class="drawer-link">LINEで簡単3ステップ</a>
+        <a href="#reasons" class="drawer-link">選ばれる4つの理由</a>
+        <a href="#comparison" class="drawer-link">他社との違い</a>
+        <a href="#works" class="drawer-link">制作実績</a>
+        <a href="#pricing" class="drawer-link">料金・見積りシミュレーター</a>
+        <a href="#faq" class="drawer-link">よくある質問</a>
+      </nav>
+      <div class="mobile-drawer-cta">
+        <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-full drawer-link" data-line-cta>
+          まずはLINEで無料見積もり（見本まで0円）
+        </a>
+        <a href="#contact" class="btn btn-outline btn-full drawer-link">
+          メールフォームで無料見本を依頼
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ================================================================
+         HERO: Studio-style Centered Copy + Layered Multi-Site Showcase
+         ================================================================ -->
+    <section class="hero-stage">
+      <div class="hero-ambient" aria-hidden="true">
+        <span class="ambient-orb orb-1"></span>
+        <span class="ambient-orb orb-2"></span>
+        <span class="ambient-orb orb-3"></span>
+      </div>
+
+      <div class="container">
+        <!-- Centered Instant-Grasp Copy -->
+        <div class="hero-center-copy">
+          <!-- First-Glance Trust Bar -->
+          <div class="first-glance-badges" aria-label="サービスの主要メリット">
+            <span class="fg-badge fg-badge-zero">
+              <strong>見本を見るまで0円</strong>
+            </span>
+            <span class="fg-badge fg-badge-rating">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <strong>4.98</strong><small>/5.0（某サイト・ココナラ実績）</small>
+            </span>
+            <span class="fg-badge fg-badge-quality">
+              低単価・ハイクオリティ・即納品
+            </span>
+          </div>
+
+          <h1 class="hero-headline">
+            <span class="nowrap-phrase">トレンドは<span class="text-accent">「見てから決める」</span></span><br />
+            ホームページ作成代行
+          </h1>
+
+          <p class="hero-subcopy">
+            <strong>無料見積もり時に代案デザインをご提案。</strong><br />
+            見てから購入を選べるから、はじめてでも失敗ゼロ。
+          </p>
+
+          <!-- Centered Primary CTA -->
+          <div class="hero-cta-row">
+            <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-xl" data-line-cta>
+              <svg class="line-svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+              </svg>
+              <span>まずはLINEで無料見積もり</span>
+              <span class="btn-micro-pill">0円</span>
+            </a>
+            <a href="#contact" class="btn btn-dark btn-xl">
+              <span>フォームで無料見本を依頼</span>
+            </a>
+          </div>
+
+          <p class="hero-micro-note">
+            最短30秒で相談完了・買わなくても完全0円・しつこい営業一切なし
+          </p>
+        </div>
+
+        <!-- Layered Multi-Site Visual Gallery Stage (Studio-style collage) -->
+        <div class="showcase-collage-wrap" aria-label="業種別デザイン案ギャラリー">
+          <!-- Decorative Floating Accents (referencing airy Studio aesthetic) -->
+          <div class="collage-deco deco-blue-sq" aria-hidden="true"></div>
+          <div class="collage-deco deco-glass-sq" aria-hidden="true"></div>
+          <div class="collage-deco deco-blue-sm" aria-hidden="true"></div>
+
+          <div class="collage-stage" id="collageStage">
+            <!-- Far Left: Personal Gym -->
+            <button
+              type="button"
+              class="site-card site-card-flank flank-left-far is-jp-mockup"
+              data-design-id="fitness"
+              aria-label="パーソナルジムのデザイン案を前面に表示"
+            >
+              <span class="site-card-tag">パーソナルジム</span>
+              <img
+                src="./assets/images/design-fitness.jpg"
+                alt="パーソナルジム（FORM）の日本語ホームページ制作サンプル"
+                loading="eager"
+              />
+            </button>
+
+            <!-- Inner Left: Hair Salon -->
+            <button
+              type="button"
+              class="site-card site-card-flank flank-left-near is-jp-mockup"
+              data-design-id="salon"
+              aria-label="美容室のデザイン案を前面に表示"
+            >
+              <span class="site-card-tag">美容室</span>
+              <img
+                src="./assets/images/design-salon.jpg"
+                alt="美容室（SUI HAIR）の日本語ホームページ制作サンプル"
+                loading="eager"
+              />
+            </button>
+
+            <!-- Inner Right: Cafe -->
+            <button
+              type="button"
+              class="site-card site-card-flank flank-right-near is-jp-mockup"
+              data-design-id="cafe"
+              aria-label="カフェのデザイン案を前面に表示"
+            >
+              <span class="site-card-tag">カフェ</span>
+              <img
+                src="./assets/images/design-cafe.jpg"
+                alt="カフェ（komorebi coffee）の日本語ホームページ制作サンプル"
+                loading="eager"
+              />
+            </button>
+
+            <!-- Far Right: Dental Clinic -->
+            <button
+              type="button"
+              class="site-card site-card-flank flank-right-far is-jp-mockup"
+              data-design-id="clinic"
+              aria-label="歯科クリニックのデザイン案を前面に表示"
+            >
+              <span class="site-card-tag">歯科クリニック</span>
+              <img
+                src="./assets/images/design-clinic.jpg"
+                alt="歯科クリニック（ひかり歯科）の日本語ホームページ制作サンプル"
+                loading="eager"
+              />
+            </button>
+
+            <!-- CENTER FRONT MAIN BROWSER WINDOW (Default: Hotel-like Luxury Real Estate) -->
+            <div class="hero-browser-window" id="heroBrowserWindow">
+              <div class="browser-chrome">
+                <div class="browser-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="browser-url-bar" id="heroStageUrl">
+                  the-residence.jp — ホテルライク不動産紹介デザイン案
+                </div>
+                <div class="browser-pill" id="heroStageBadge">デザイン案イメージ</div>
+              </div>
+              <div class="browser-viewport">
+                <img
+                  id="heroStageImg"
+                  src="./assets/images/design-realestate.jpg"
+                  alt="ホテルライクな不動産紹介ホームページのデザイン案"
+                  width="1280"
+                  height="720"
+                  loading="eager"
+                />
+                <div class="browser-caption-bar">
+                  <div>
+                    <span class="bc-cat" id="heroStageCat">ホテルライク不動産・建築</span>
+                    <strong class="bc-title" id="heroStageTitle">上質なホテルライク空間を魅せる高級不動産サイト</strong>
+                  </div>
+                  <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="bc-cta" data-line-cta>
+                    こんなデザインで見本をもらう →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Industry Switcher Tabs -->
+          <div class="showcase-tabs" role="tablist" aria-label="デザイン案を切り替え">
+            <button type="button" class="showcase-tab is-active" data-switch="realestate" role="tab" aria-selected="true">
+              ホテルライク不動産
+            </button>
+            <button type="button" class="showcase-tab" data-switch="fitness" role="tab" aria-selected="false">
+              パーソナルジム
+            </button>
+            <button type="button" class="showcase-tab" data-switch="salon" role="tab" aria-selected="false">
+              美容室
+            </button>
+            <button type="button" class="showcase-tab" data-switch="cafe" role="tab" aria-selected="false">
+              カフェ
+            </button>
+            <button type="button" class="showcase-tab" data-switch="clinic" role="tab" aria-selected="false">
+              歯科クリニック
+            </button>
+          </div>
+          <p class="showcase-hint">
+            ↑ タブや左右のサイトをクリックしてデザイン案を切り替えられます。あなたの業種に合わせたオリジナル見本を無料で作成します。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metrics Trust Strip -->
+    <section class="metrics-strip" aria-label="数字で見る実績">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-item" data-reveal>
+            <div class="metric-num">
+              <span class="count-up" data-target="4.98" data-decimals="2">4.98</span><span class="metric-unit">/5.0</span>
+            </div>
+            <div class="metric-label">某サイト（ココナラ）高評価実績</div>
+          </div>
+          <div class="metric-item" data-reveal="delay-1">
+            <div class="metric-num">
+              <span class="count-up" data-target="0" data-decimals="0">0</span><span class="metric-unit">円</span>
+            </div>
+            <div class="metric-label">代案デザイン確認までの費用</div>
+          </div>
+          <div class="metric-item" data-reveal="delay-2">
+            <div class="metric-num">
+              <span class="count-up" data-target="300" data-decimals="0">300</span><span class="metric-unit">件+</span>
+            </div>
+            <div class="metric-label">店舗・企業・個人の累計制作数</div>
+          </div>
+          <div class="metric-item" data-reveal="delay-3">
+            <div class="metric-num">
+              <span class="metric-prefix">最短</span><span class="count-up" data-target="2" data-decimals="0">2</span><span class="metric-unit">日</span>
+            </div>
+            <div class="metric-label">スピード即納品に対応</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SUPER EASY LINE FLOW: Visual LINE Chat Demo!
+         ================================================================ -->
+    <section class="section section-easy" id="easy-line">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="section-eyebrow">SUPER EASY</span>
+          <h2 class="section-title">
+            こんなに簡単！<br class="sp-only" />
+            <span class="text-line">LINE</span>でデザイン見本＆見積もりが届くまで
+          </h2>
+          <p class="section-desc">
+            面倒な打ち合わせや分厚い資料は一切不要。LINEで業種とイメージを一言送るだけで、無料の代案デザインとお見積りをお届けします。
+          </p>
+        </div>
+
+        <div class="easy-grid">
+          <!-- Realistic Interactive LINE Phone Mockup -->
+          <div class="line-phone-wrap" data-reveal>
+            <div class="line-phone">
+              <div class="line-phone-header">
+                <span class="lp-back" aria-hidden="true">‹</span>
+                <div class="lp-title">
+                  <strong>見てから決めるHP制作【公式】</strong>
+                  <span>返信スピード◎・見本確認まで0円</span>
+                </div>
+                <span class="lp-status">無料相談中</span>
+              </div>
+
+              <div class="line-chat-body">
+                <div class="chat-date">今日</div>
+
+                <!-- User Message 1 -->
+                <div class="chat-row chat-user">
+                  <div class="chat-bubble user-bubble">
+                    はじめまして！新しく開く美容室のHPを作りたいです。白ベースで落ち着いた雰囲気が理想です✨
+                  </div>
+                  <span class="chat-time">既読 10:02</span>
+                </div>
+
+                <!-- Agency Message 1 -->
+                <div class="chat-row chat-bot">
+                  <div class="chat-avatar" aria-hidden="true">担</div>
+                  <div class="chat-stack">
+                    <div class="chat-bubble bot-bubble">
+                      ご相談ありがとうございます！<br />
+                      まずは無料で<strong>【代案デザイン見本】</strong>と<strong>【お見積り】</strong>をお作りしますね😊
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Agency Message 2: Design Preview + Estimate Card -->
+                <div class="chat-row chat-bot">
+                  <div class="chat-avatar" aria-hidden="true">担</div>
+                  <div class="chat-stack">
+                    <div class="chat-proposal-card">
+                      <div class="cpc-badge">無料デザイン見本＆お見積り</div>
+                      <div class="cpc-thumbs">
+                        <img src="./assets/images/design-salon.jpg" alt="デザイン案A" />
+                        <img src="./assets/images/design-clinic.jpg" alt="デザイン案B" />
+                      </div>
+                      <div class="cpc-body">
+                        <strong>代案デザイン2パターンをご提案</strong>
+                        <p>お見積り：基本プラン <b>28,000円（税込）〜</b><br />納期目安：最短2日〜</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- User Message 2 -->
+                <div class="chat-row chat-user">
+                  <div class="chat-bubble user-bubble">
+                    え、このクオリティで見本まで0円なんですか！？すごく気に入ったのでA案でお願いします！
+                  </div>
+                  <span class="chat-time">既読 10:15</span>
+                </div>
+              </div>
+
+              <div class="line-phone-footer">
+                <span class="lp-input-fake">業種・イメージを一言送るだけ…</span>
+                <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="lp-send-btn" data-line-cta>送信</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: 3 Simple Steps -->
+          <div class="easy-steps-col" data-reveal="delay-1">
+            <div class="easy-step-card">
+              <div class="es-num">01</div>
+              <div>
+                <div class="es-badge">所要時間たった30秒</div>
+                <h3>LINEで「業種」と「理想の雰囲気」を送る</h3>
+                <p>
+                  「ホテルライクな不動産サイト」「爽やかなフィットネス」「おまかせで！」など、ざっくりした一言でOK。文章や写真が揃っていなくても大丈夫です。
+                </p>
+              </div>
+            </div>
+
+            <div class="easy-step-card is-highlight">
+              <div class="es-num">02</div>
+              <div>
+                <div class="es-badge es-badge-gold">ここが完全0円！</div>
+                <h3>代案デザイン（見本）と見積もりが届く</h3>
+                <p>
+                  あなたの事業に合わせて作成した<strong>完成イメージ（代案デザイン）と明朗なお見積り</strong>をLINEにお届けします。スマホですぐ確認できます。
+                </p>
+              </div>
+            </div>
+
+            <div class="easy-step-card">
+              <div class="es-num">03</div>
+              <div>
+                <div class="es-badge">買わなくてもOK</div>
+                <h3>見てから「購入するか」を自由に選べる</h3>
+                <p>
+                  「これなら頼みたい！」と納得できたら本制作へ（最短2日〜納品）。イメージと違えば<strong>「今回は見送ります」の一言で終了・0円</strong>です。
+                </p>
+              </div>
+            </div>
+
+            <div class="easy-cta-box">
+              <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-lg btn-full" data-line-cta>
+                <svg class="line-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+                </svg>
+                <span>まずはLINEで無料見積もり・見本をもらう</span>
+              </a>
+              <p>※24時間受付中・無理な営業は一切いたしません</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pain Points -> Paradigm Shift -->
+    <section class="section section-alt" id="problem">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="section-eyebrow">PROBLEM</span>
+          <h2 class="section-title">ホームページ制作で、<br class="sp-only" />こんな不安はありませんか？</h2>
+        </div>
+
+        <div class="pain-grid">
+          <article class="pain-card" data-reveal>
+            <div class="pain-num">01</div>
+            <h3>先に払って失敗するのが怖い</h3>
+            <p>完成するまでどんなデザインになるか分からず、「思っていた雰囲気と違う…」と後悔したくない。</p>
+          </article>
+          <article class="pain-card" data-reveal="delay-1">
+            <div class="pain-num">02</div>
+            <h3>制作会社の見積もりが高すぎる</h3>
+            <p>30万〜100万円の高額見積もりや、毎月の高い保守費がかかって手が出せない。</p>
+          </article>
+          <article class="pain-card" data-reveal="delay-2">
+            <div class="pain-num">03</div>
+            <h3>格安サービスは安っぽく見えそう</h3>
+            <p>テンプレート感丸出しの安っぽいサイトで、お店や会社のブランド価値を落としたくない。</p>
+          </article>
+          <article class="pain-card" data-reveal="delay-3">
+            <div class="pain-num">04</div>
+            <h3>公開まで何ヶ月も待てない</h3>
+            <p>開業や新規事業の立ち上げ、広告配信に合わせて、今すぐクオリティの高いサイトが欲しい。</p>
+          </article>
+        </div>
+
+        <div class="solution-banner" data-reveal>
+          <div class="solution-banner-media">
+            <img
+              src="./assets/images/mockup-process.jpg"
+              alt="無料見積もり時に代案デザインを比較・提案する様子"
+              width="1200"
+              height="750"
+              loading="lazy"
+            />
+          </div>
+          <div class="solution-banner-body">
+            <span class="solution-pill">NEW STANDARD</span>
+            <h3>
+              その不安、<strong>「見本を見てから決める」</strong><br />
+              新スタンダードがすべて解消します。
+            </h3>
+            <p>
+              当サービスでは、ご契約前に<strong>無料見積もりと一緒に「代案デザイン（完成見本）」をご提案</strong>しています。
+            </p>
+            <p>
+              デザイン・高級感・スマホでの見やすさを実際にご確認いただき、心から納得できた場合のみご購入ください。気に入らなければ0円で見送りOK、しつこい営業も一切ありません。
+            </p>
+            <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-line" data-line-cta>
+              まずはLINEで無料見積もり・見本をもらう
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Reasons to Choose Us -->
+    <section class="section" id="reasons">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-eyebrow">WHY CHOOSE US</span>
+          <h2 class="section-title">選ばれる<span class="text-accent">4つの理由</span></h2>
+          <p class="section-desc">
+            「即納品・低単価・ハイクオリティデザイン・見てから決められる安心感」をすべて両立。
+          </p>
+        </div>
+
+        <div class="reasons-grid">
+          <article class="reason-card" data-reveal>
+            <div class="reason-top">
+              <span class="reason-num">01</span>
+              <span class="reason-tag">リスクゼロ</span>
+            </div>
+            <h3>見てから決められる圧倒的安心感</h3>
+            <p>
+              見積もり段階で、あなたの業種や強みに合わせた<strong>代案デザインを無料提案</strong>。「お金を払ってからイメージと違ったらどうしよう」という不安を完全になくしました。
+            </p>
+          </article>
+
+          <article class="reason-card" data-reveal="delay-1">
+            <div class="reason-top">
+              <span class="reason-num">02</span>
+              <span class="reason-tag">高コスパ</span>
+            </div>
+            <h3>28,000円〜の低単価 × ハイクオリティ</h3>
+            <p>
+              ホテルライクな不動産、高級サロン、スタイリッシュなジム、信頼感ある法人サイトまで。制作会社の30万〜50万円クラスに匹敵するデザインを直接制作ならではの適正価格でご提供します。
+            </p>
+          </article>
+
+          <article class="reason-card" data-reveal="delay-2">
+            <div class="reason-top">
+              <span class="reason-num">03</span>
+              <span class="reason-tag">スピード対応</span>
+            </div>
+            <h3>最短2日〜の即納品スピード</h3>
+            <p>
+              「来週オープンに間に合わせたい」「すぐ広告を回したい」というビジネスチャンスを逃しません。LINEでのスムーズな連携により、最短2日〜の即納品を実現します。
+            </p>
+          </article>
+
+          <article class="reason-card" data-reveal="delay-3">
+            <div class="reason-top">
+              <span class="reason-num">04</span>
+              <span class="reason-tag">確かな信頼</span>
+            </div>
+            <h3>ココナラ評価 ★4.98・累計300件以上の実績</h3>
+            <p>
+              某大手スキルサイト（ココナラ）にて5段階評価4.98を獲得。Webの専門知識がない方でも「丸投げ」で安心して進められる丁寧なサポートが強みです。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section section-dark" id="comparison">
+      <div class="container">
+        <div class="section-head center light" data-reveal>
+          <span class="section-eyebrow">COMPARISON</span>
+          <h2 class="section-title">一般的な制作会社との違い</h2>
+          <p class="section-desc">
+            従来の「払ってからデザインを見る」制作から、「見てから決める」時代へ。
+          </p>
+        </div>
+
+        <div class="comparison-wrap" data-reveal>
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th scope="col">比較項目</th>
+                <th scope="col" class="col-featured">
+                  <span class="featured-badge">おすすめ</span>
+                  当サービス<br /><small>見てから決めるHP制作</small>
+                </th>
+                <th scope="col">一般的なWeb制作会社</th>
+                <th scope="col">格安テンプレート業者</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">購入前のデザイン確認</th>
+                <td class="col-featured"><strong class="check-best">◎ 無料見積もり時に代案を提案</strong></td>
+                <td>× 契約・着手金の入金後</td>
+                <td>△ 既存テンプレのみ確認</td>
+              </tr>
+              <tr>
+                <th scope="row">気に入らない場合</th>
+                <td class="col-featured"><strong class="check-best">◎ 0円で見送り可能</strong></td>
+                <td>× キャンセル不可・違約金</td>
+                <td>× 返金不可が多い</td>
+              </tr>
+              <tr>
+                <th scope="row">制作費用の目安</th>
+                <td class="col-featured"><strong class="check-best">◎ 28,000円（税込）〜</strong></td>
+                <td>× 30万〜100万円以上</td>
+                <td>○ 3万〜10万円</td>
+              </tr>
+              <tr>
+                <th scope="row">納品スピード</th>
+                <td class="col-featured"><strong class="check-best">◎ 最短2日〜（即納品）</strong></td>
+                <td>× 1〜3ヶ月</td>
+                <td>△ 2週間〜1ヶ月</td>
+              </tr>
+              <tr>
+                <th scope="row">デザインクオリティ</th>
+                <td class="col-featured"><strong class="check-best">◎ 業種特化のハイクオリティ設計</strong></td>
+                <td>○ 高品質</td>
+                <td>× 量産感・安っぽさが出やすい</td>
+              </tr>
+              <tr>
+                <th scope="row">相談の手軽さ</th>
+                <td class="col-featured"><strong class="check-best">◎ LINEで30秒・丸投げOK</strong></td>
+                <td>× 複数回のオンライン会議が必要</td>
+                <td>△ メール中心で時間がかかる</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio / Live Client Works Section -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section-head split" data-reveal>
+          <div>
+            <span class="section-eyebrow">WORKS</span>
+            <h2 class="section-title">公開中の制作実績</h2>
+            <p class="section-desc">
+              実際に公開・運用されているクライアント様のホームページです。リンク先から実際の仕上がりをご確認ください。
+            </p>
+          </div>
+          <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-line" data-line-cta>
+            他の業種デザインをLINEで無料相談
+          </a>
+        </div>
+
+        <div class="works-grid">
+          <!-- Work 1 -->
+          <article class="work-card" data-reveal>
+            <a
+              href="https://benriya-magokorodou.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="work-thumb-link"
+              aria-label="便利屋 まごころ堂 様の実際のサイトを開く"
+            >
+              <div class="work-thumb">
+                <img
+                  src="./assets/images/work-magokorodou.jpg"
+                  alt="便利屋 まごころ堂 様 ホームページ制作実績"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                />
+                <span class="work-open-badge">実際のサイトを見る ↗</span>
+              </div>
+            </a>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-cat">店舗・地域密着サービス</span>
+                <span class="work-url">benriya-magokorodou.com</span>
+              </div>
+              <h3 class="work-title">便利屋 まごころ堂 様</h3>
+              <p class="work-desc">
+                ハウスクリーニング・不用品回収・各種代行サービスを展開する地域密着型サイト。安心感と親しみやすさを大切にしながら、スマホからすぐ問い合わせできる導線を設計。
+              </p>
+              <a
+                href="https://benriya-magokorodou.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                公開サイトを確認する ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Work 2 -->
+          <article class="work-card" data-reveal="delay-1">
+            <a
+              href="https://en-shu.jp/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="work-thumb-link"
+              aria-label="EN-SHU 様の実際のサイトを開く"
+            >
+              <div class="work-thumb">
+                <img
+                  src="./assets/images/work-enshu.jpg"
+                  alt="EN-SHU 様 公式サイト制作実績"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                />
+                <span class="work-open-badge">実際のサイトを見る ↗</span>
+              </div>
+            </a>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-cat">ブランド・公式サイト</span>
+                <span class="work-url">en-shu.jp</span>
+              </div>
+              <h3 class="work-title">EN-SHU 様</h3>
+              <p class="work-desc">
+                世界観と信頼感を伝える洗練された公式Webサイト。余白を活かした上質なタイポグラフィと直感的な情報整理により、ブランド価値を印象づけるデザインに仕上げています。
+              </p>
+              <a
+                href="https://en-shu.jp/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                公開サイトを確認する ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Work 3 -->
+          <article class="work-card" data-reveal>
+            <a
+              href="https://ministarcorp.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="work-thumb-link"
+              aria-label="MiniStar 様の実際のサイトを開く"
+            >
+              <div class="work-thumb">
+                <img
+                  src="./assets/images/work-ministar.jpg"
+                  alt="MiniStar 様 コーポレートサイト制作実績"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                />
+                <span class="work-open-badge">実際のサイトを見る ↗</span>
+              </div>
+            </a>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-cat">コーポレート・輸入事業</span>
+                <span class="work-url">ministarcorp.com</span>
+              </div>
+              <h3 class="work-title">MiniStar 様</h3>
+              <p class="work-desc">
+                「世界と日本を、商品でつなぐ」輸入・プロダクト事業のコーポレートサイト。法人取引先からの信頼を高める端正なレイアウトと、先進性を感じるモダンなデザインを両立。
+              </p>
+              <a
+                href="https://ministarcorp.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                公開サイトを確認する ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Work 4 -->
+          <article class="work-card" data-reveal="delay-1">
+            <a
+              href="https://zishin.info/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="work-thumb-link"
+              aria-label="株式会社ZishiN 様の実際のサイトを開く"
+            >
+              <div class="work-thumb">
+                <img
+                  src="./assets/images/work-zishin.jpg"
+                  alt="株式会社ZishiN 様 コーポレートサイト制作実績"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                />
+                <span class="work-open-badge">実際のサイトを見る ↗</span>
+              </div>
+            </a>
+            <div class="work-body">
+              <div class="work-meta">
+                <span class="work-cat">コーポレート・人材／AI支援</span>
+                <span class="work-url">zishin.info</span>
+              </div>
+              <h3 class="work-title">株式会社ZishiN 様</h3>
+              <p class="work-desc">
+                Z世代特化の人材支援・マーケティング・AI伴走支援を手掛ける企業サイト。誠実さと勢いを表現するコントラストの効いた構成で、事業内容と問い合わせ導線を明快に整理。
+              </p>
+              <a
+                href="https://zishin.info/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="work-link"
+              >
+                公開サイトを確認する ↗
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="works-footer" data-reveal>
+          <p>その他にも不動産・フィットネス・美容室・飲食店・士業など多数の実績を公開中です。</p>
+          <p class="reviews-note">※カード画像はイメージモックアップです。各リンクより実際の公開サイトをご覧いただけます。</p>
+          <div class="works-footer-btns">
+            <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-lg" data-line-cta>
+              まずはLINEで無料見積もりをもらう
+            </a>
+            <a href="#contact" class="btn btn-secondary btn-lg">
+              メールフォームで無料見本を依頼する
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing & Interactive Simulator -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <span class="section-eyebrow">PRICING</span>
+          <h2 class="section-title">明朗会計の料金プラン</h2>
+          <p class="section-desc">
+            見本デザインのご提案までは完全0円。ご納得いただけた場合のみ、低単価・買い切りで制作できます。
+          </p>
+        </div>
+
+        <div class="pricing-cards">
+          <div class="plan-card plan-card-free" data-reveal>
+            <div class="plan-badge">まずはここから</div>
+            <h3 class="plan-name">無料見本デザイン提案</h3>
+            <div class="plan-price">
+              <span class="plan-amount">0</span>
+              <span class="plan-unit">円</span>
+            </div>
+            <p class="plan-sub">見積もり＋代案デザイン提案（購入義務なし）</p>
+            <ul class="plan-features">
+              <li>LINEまたはフォームで簡単ヒアリング</li>
+              <li>あなた専用の代案デザイン（見本）を作成</li>
+              <li>最適な構成と明朗なお見積りのご提示</li>
+              <li>イメージと違えば0円でキャンセルOK</li>
+            </ul>
+            <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-full" data-line-cta>LINEで無料見本を申し込む</a>
+          </div>
+
+          <div class="plan-card plan-card-main" data-reveal="delay-1">
+            <div class="plan-badge plan-badge-primary">人気No.1｜納得後に購入</div>
+            <h3 class="plan-name">ホームページ制作 基本プラン</h3>
+            <div class="plan-price">
+              <span class="plan-amount">28,000</span>
+              <span class="plan-unit">円<small>（税込）〜</small></span>
+            </div>
+            <p class="plan-sub">最短2日〜納品・月額保守費なし（買い切り）</p>
+            <ul class="plan-features">
+              <li>ご納得いただいた代案デザインをベースに本制作</li>
+              <li>PC・スマホ・タブレット完全レスポンシブ対応</li>
+              <li>お問い合わせフォーム・SNS／LINE導線設置</li>
+              <li>検索エンジン向けの内部基本SEO対策</li>
+              <li>高画質イメージ写真選定・修正対応込み</li>
+            </ul>
+            <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" data-line-cta>まずは0円で見本を依頼する</a>
+          </div>
+        </div>
+
+        <!-- Interactive Estimate Simulator -->
+        <div class="simulator-box" data-reveal>
+          <div class="simulator-head">
+            <div>
+              <span class="section-eyebrow">SIMULATOR</span>
+              <h3>かんたん料金シミュレーター</h3>
+              <p>必要なオプションを選ぶと、採用時の想定制作費がその場で分かります。</p>
+            </div>
+            <div class="simulator-total-box">
+              <div class="sim-zero-note">見本提案まで <strong>0円</strong></div>
+              <div class="sim-total-label">ご採用時の目安金額（税込）</div>
+              <div class="sim-total-value">¥<span id="simTotal">28,000</span></div>
+            </div>
+          </div>
+
+          <div class="simulator-options" id="simulatorOptions">
+            <label class="sim-option">
+              <input type="checkbox" value="10000" data-name="ドメイン・サーバー取得＆公開設定代行（+10,000円）" />
+              <span class="sim-option-card">
+                <span class="sim-option-title">ドメイン・サーバー取得＆設定代行</span>
+                <span class="sim-option-desc">面倒な契約・公開作業を丸投げOK</span>
+                <span class="sim-option-price">+10,000円</span>
+              </span>
+            </label>
+
+            <label class="sim-option">
+              <input type="checkbox" value="10000" data-name="文章をゼロから作成（+10,000円）" />
+              <span class="sim-option-card">
+                <span class="sim-option-title">文章をゼロから作成（原稿代行）</span>
+                <span class="sim-option-desc">ヒアリング内容から売れる文章を作成</span>
+                <span class="sim-option-price">+10,000円</span>
+              </span>
+            </label>
+
+            <label class="sim-option">
+              <input type="checkbox" value="20000" data-name="トップページ動きの演出追加（+20,000円）" />
+              <span class="sim-option-card">
+                <span class="sim-option-title">トップページ動きの演出追加</span>
+                <span class="sim-option-desc">洗練されたスクロール・モーション演出</span>
+                <span class="sim-option-price">+20,000円</span>
+              </span>
+            </label>
+
+            <label class="sim-option">
+              <input type="checkbox" value="20000" data-name="求人・スタッフ募集ページ追加（+20,000円）" />
+              <span class="sim-option-card">
+                <span class="sim-option-title">求人・スタッフ募集ページ追加</span>
+                <span class="sim-option-desc">採用応募を増やす専用セクション／ページ</span>
+                <span class="sim-option-price">+20,000円</span>
+              </span>
+            </label>
+
+            <label class="sim-option">
+              <input type="checkbox" value="15000" data-name="多言語対応・1言語追加（+15,000円）" />
+              <span class="sim-option-card">
+                <span class="sim-option-title">多言語対応（1言語追加・翻訳込）</span>
+                <span class="sim-option-desc">インバウンド・海外取引先向けに最適</span>
+                <span class="sim-option-price">+15,000円</span>
+              </span>
+            </label>
+          </div>
+
+          <div class="simulator-actions">
+            <div class="sim-btn-group">
+              <button type="button" class="btn btn-line" id="applySimLineBtn">
+                この内容をLINEで送って無料見本をもらう
+              </button>
+              <button type="button" class="btn btn-outline" id="applySimulatorBtn">
+                フォームに反映する
+              </button>
+            </div>
+            <span class="simulator-disclaimer">※ページ数やご要望により変動する場合があります。</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews / Social Proof -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head split" data-reveal>
+          <div>
+            <span class="section-eyebrow">REVIEWS</span>
+            <h2 class="section-title">お客様からの高い評価</h2>
+            <p class="section-desc">
+              某大手スキルサイト（ココナラ）にて<strong>5段階評価 4.98</strong>の圧倒的なご満足をいただいています。
+            </p>
+          </div>
+          <div class="rating-summary-box">
+            <div class="rs-stars" aria-hidden="true">★★★★★</div>
+            <div class="rs-score">4.98 <span>/ 5.0</span></div>
+            <div class="rs-caption">ココナラ評価実績</div>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card" data-reveal>
+            <div class="review-stars">★★★★★ <span>5.0</span></div>
+            <h3>「見本を見た瞬間に即決しました」</h3>
+            <p>
+              初めてのホームページ制作で不安だらけでしたが、見積もり段階で想像以上にハイクオリティな見本デザインを出していただき感動しました。この価格とスピードは他では考えられません。
+            </p>
+            <div class="review-author">地域密着サービス業・代表様</div>
+          </article>
+
+          <article class="review-card" data-reveal="delay-1">
+            <div class="review-stars">★★★★★ <span>5.0</span></div>
+            <h3>「レスポンスが早く、最短で公開できた」</h3>
+            <p>
+              事業立ち上げに合わせて急ぎでコーポレートサイトが必要でしたが、やり取りが非常に丁寧かつスピーディーで、短期間で理想通りの洗練されたサイトを公開できました。
+            </p>
+            <div class="review-author">法人経営・代表取締役様</div>
+          </article>
+
+          <article class="review-card" data-reveal="delay-2">
+            <div class="review-stars">★★★★★ <span>5.0</span></div>
+            <h3>「知識ゼロでも丸投げできて安心でした」</h3>
+            <p>
+              文章や構成のアイデア出しからスマホ表示の調整まで親身に相談に乗っていただきました。見てから購入を決められる仕組みのおかげで、最初から最後まで安心してお任せできました。
+            </p>
+            <div class="review-author">店舗オーナー・個人事業主様</div>
+          </article>
+        </div>
+
+        <div class="reviews-cta" data-reveal>
+          <p class="reviews-note">
+            ※某大手スキルサイト（ココナラ）での累計評価4.98（5段階評価）のご評価傾向をもとにご紹介しています。
+          </p>
+          <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-line" data-line-cta>
+            まずはLINEで無料見積もり・見本をもらう（0円）
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-alt" id="faq">
+      <div class="container container-narrow">
+        <div class="section-head center" data-reveal>
+          <span class="section-eyebrow">FAQ</span>
+          <h2 class="section-title">よくある質問</h2>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>本当に代案デザイン（見本）を見るまで0円ですか？購入しなくても大丈夫？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                はい、完全0円です。無料見積もり時にご提案する代案デザインをご覧いただき、ご納得いただけた場合のみご購入ください。イメージに合わない場合はそのまま見送っていただいて問題なく、費用やキャンセル料は一切発生しません。
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>LINEで無料見積もりを頼むとき、何を送ればいいですか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                「業種（例：不動産、ジム、美容室など）」と「好みの雰囲気（例：ホテルライク、シンプル、スタイリッシュなど）」を一言お送りいただくだけで大丈夫です。決まっていなければ「おまかせで提案してほしい」でも大歓迎です。
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>なぜこの低価格・短納期でハイクオリティなデザインが可能なのですか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                営業マンや代理店を通さず、300件以上の実績を持つ制作者がヒアリングからデザイン・実装まで一貫して直接担当するためです。中間コストを省くことで、低価格・最短2日〜の即納品・高品質を両立しています。
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>ドメインやサーバーのことが全く分かりません。サポートしてもらえますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                はい、ご安心ください。サーバー・ドメインの取得から公開設定まで丸ごとお任せいただける代行オプションをご用意しています。専門用語を使わず分かりやすくご案内します。
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>スマートフォン表示や、納品前の細かな修正にも対応していますか？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a">
+              <div class="faq-a-inner">
+                はい、すべての制作プランでPC・スマートフォン・タブレットのレスポンシブ表示に標準対応しています。代案デザインをご確認いただいた後の文言変更や細部の微調整にも柔軟に対応いたします。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section (LINE + Coconala + Direct Form) -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info" data-reveal>
+            <span class="section-eyebrow light-eyebrow">FREE MOCKUP &amp; ESTIMATE</span>
+            <h2 class="contact-title">
+              まずは<strong>0円</strong>で、<br />
+              あなたのサイトの<br />
+              デザイン見本をお届けします。
+            </h2>
+            <p class="contact-lead">
+              一番カンタンなのはLINEでの無料相談。業種を一言送るだけで、代案デザインとお見積りを無料でご提案します。
+            </p>
+
+            <!-- Primary LINE Card -->
+            <div class="line-cta-card">
+              <div class="lcc-head">
+                <span class="lcc-badge">一番人気・最短30秒</span>
+                <span class="lcc-zero">見本を見るまで0円</span>
+              </div>
+              <p>スマホからそのままチャットで相談OK。デザイン案の画像もLINEですぐ確認できます。</p>
+              <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="btn btn-line btn-lg btn-full" data-line-cta>
+                <svg class="line-svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+                </svg>
+                <span>まずはLINEで無料見積もり</span>
+              </a>
+            </div>
+
+            <!-- Direct Trust Promises Card -->
+            <div class="coconala-card">
+              <div class="coconala-card-head">
+                <span class="coconala-badge">安心の3つのお約束</span>
+                <span class="coconala-stars">★ 4.98 / 5.0</span>
+              </div>
+              <ul class="direct-promise-list">
+                <li>✓ 代案デザイン（見本）確認まで完全0円</li>
+                <li>✓ イメージに合わなければそのまま見送りOK</li>
+                <li>✓ 最短2日〜の即納品・原則24時間以内に返信</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right: Direct Lead Form -->
+          <div class="contact-form-wrap" data-reveal="delay-1">
+            <div class="form-card">
+              <div class="form-card-head">
+                <h3>メールフォームで無料見本・お見積りを依頼</h3>
+                <p>LINEをご利用でない方はこちらから1分でご依頼いただけます。</p>
+              </div>
+
+              <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-group">
+                  <label for="clientName">お名前 / 会社名・店舗名 <span class="req">必須</span></label>
+                  <input type="text" id="clientName" name="name" placeholder="例）山田 太郎 / 〇〇不動産" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="clientEmail">メールアドレス <span class="req">必須</span></label>
+                  <input type="email" id="clientEmail" name="email" placeholder="例）info@example.com" required />
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="businessType">業種・ご希望テイスト <span class="req">必須</span></label>
+                    <select id="businessType" name="businessType" required>
+                      <option value="">選択してください</option>
+                      <option value="不動産・建築（ホテルライク等）">不動産・建築（ホテルライク等）</option>
+                      <option value="フィットネス・パーソナルジム">フィットネス・パーソナルジム</option>
+                      <option value="美容室・ネイル・エステサロン">美容室・ネイル・エステサロン</option>
+                      <option value="飲食・カフェ・レストラン">飲食・カフェ・レストラン</option>
+                      <option value="クリニック・整体・士業">クリニック・整体・士業</option>
+                      <option value="企業コーポレート・LP">企業コーポレート・LP</option>
+                      <option value="その他">その他</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="deadline">ご希望の納期目安</label>
+                    <select id="deadline" name="deadline">
+                      <option value="できるだけ早く（最短希望）">できるだけ早く（最短希望）</option>
+                      <option value="1〜2週間以内">1〜2週間以内</option>
+                      <option value="1ヶ月以内">1ヶ月以内</option>
+                      <option value="未定・まずは見本を見たい">未定・まずは見本を見たい</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="selectedOptions">ご興味のあるオプション・想定ご予算</label>
+                  <input
+                    type="text"
+                    id="selectedOptions"
+                    name="selectedOptions"
+                    placeholder="基本プラン（28,000円〜）※シミュレーターから自動反映"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="message">ご要望・理想の雰囲気など <span class="req">必須</span></label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="例）ホテルライクで高級感のある不動産紹介サイトを作りたいです。まずは無料のデザイン見本と見積もりをお願いします。"
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="form-error" id="formError" role="alert" aria-live="polite"></div>
+
+                <button type="submit" class="btn btn-primary btn-lg btn-full">
+                  <span>0円で代案デザイン（見本）を依頼する</span>
+                </button>
+                <p class="form-footnote">※送信だけで料金が発生することは一切ありません。</p>
+              </form>
+
+              <div class="form-success" id="formSuccess" hidden>
+                <div class="success-icon" aria-hidden="true">✓</div>
+                <h3>無料デザイン見本のご依頼ありがとうございます！</h3>
+                <p>内容を確認のうえ、原則24時間以内に代案デザインとお見積りをご案内いたします。</p>
+                <div class="success-summary" id="successSummary"></div>
+                <div class="success-actions">
+                  <button type="button" class="btn btn-secondary btn-sm" id="resetFormBtn">入力画面に戻る</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand brand-light">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="2.2"/>
+                <path d="M8 20H16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M7.5 11.2L10.5 14L16.5 8.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-en">MITEKARA WEB</span>
+              <span class="brand-jp">見てから決めるホームページ作成代行</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            無料見積もり時に代案デザインを提案。見本を見るまで完全0円、低単価・即納品・ハイクオリティで理想のホームページを形にします。
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>メニュー</h4>
+          <ul>
+            <li><a href="#easy-line">LINEで簡単3ステップ</a></li>
+            <li><a href="#reasons">選ばれる4つの理由</a></li>
+            <li><a href="#comparison">他社との比較</a></li>
+            <li><a href="#works">公開中の制作実績</a></li>
+            <li><a href="#pricing">料金・シミュレーター</a></li>
+            <li><a href="#faq">よくある質問</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>公開中の制作実績</h4>
+          <ul>
+            <li><a href="https://benriya-magokorodou.com/" target="_blank" rel="noopener noreferrer">便利屋 まごころ堂 様 ↗</a></li>
+            <li><a href="https://en-shu.jp/" target="_blank" rel="noopener noreferrer">EN-SHU 様 ↗</a></li>
+            <li><a href="https://ministarcorp.com/" target="_blank" rel="noopener noreferrer">MiniStar 様 ↗</a></li>
+            <li><a href="https://zishin.info/" target="_blank" rel="noopener noreferrer">株式会社ZishiN 様 ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4>無料ご相談窓口</h4>
+          <ul>
+            <li><a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" data-line-cta>まずはLINEで無料見積もり</a></li>
+            <li><a href="#contact">メールフォームで無料相談</a></li>
+            <li><a href="#pricing">料金シミュレーター</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> MITEKARA WEB. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================================================================
+       ALWAYS-VISIBLE PERSISTENT LINE CTA (Desktop Floating + Mobile Bar)
+       ================================================================ -->
+  <div class="floating-line-dock" id="floatingLineDock">
+    <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="floating-line-btn" data-line-cta aria-label="まずはLINEで無料見積もり">
+      <span class="fl-pulse" aria-hidden="true"></span>
+      <span class="fl-icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+        </svg>
+      </span>
+      <span class="fl-text">
+        <span class="fl-top">見本を見るまで0円</span>
+        <strong class="fl-main">まずはLINEで無料見積もり</strong>
+      </span>
+    </a>
+  </div>
+
+  <!-- LINE Quick Estimate Modal (active until LINE_OFFICIAL_URL is set in main.js) -->
+  <div class="line-modal" id="lineModal" role="dialog" aria-modal="true" aria-labelledby="lineModalTitle" hidden>
+    <div class="line-modal-backdrop" data-close-modal></div>
+    <div class="line-modal-card">
+      <button type="button" class="line-modal-close" data-close-modal aria-label="閉じる">×</button>
+      <div class="lm-badge">見本を見るまで0円・最短30秒</div>
+      <h3 id="lineModalTitle">まずはLINEで無料見積もり＆デザイン見本</h3>
+      <p class="lm-desc">
+        下記のテンプレートをコピーしてLINEで送るだけで、あなた専用の<strong>代案デザイン見本＋お見積り</strong>を無料作成してお送りします。
+      </p>
+
+      <div class="lm-template-box">
+        <label for="lineTemplateText">コピーしてそのまま送れるメッセージ</label>
+        <textarea id="lineTemplateText" rows="4" readonly>無料デザイン見本とお見積りをお願いします！
+・業種：
+・理想の雰囲気（ホテルライク／シンプル／おまかせ等）：
+・ご希望オプション：</textarea>
+        <button type="button" class="btn btn-outline btn-sm" id="copyTemplateBtn">
+          メッセージをコピーする
+        </button>
+      </div>
+
+      <div class="lm-actions">
+        <a href="#contact" class="btn btn-line btn-full" id="modalToFormBtn">
+          メールフォームから無料見本を依頼する
+        </a>
+      </div>
+      <p class="lm-dev-note">
+        ※本番公開時は <code>main.js</code> の <code>LINE_OFFICIAL_URL</code> に公式LINE URLを設定すると、ボタンクリックで直接LINEが開きます。
+      </p>
+    </div>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
