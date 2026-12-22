@@ -130,6 +130,7 @@ document.addEventListener("DOMContentLoaded", () => {
       passwordGate.classList.add("is-unlocked");
       setTimeout(() => passwordGate.remove(), 380);
     }
+    requestAnimationFrame(() => window.dispatchEvent(new Event("resize")));
   };
 
   try {
@@ -216,43 +217,148 @@ document.addEventListener("DOMContentLoaded", () => {
     drawerLinks.forEach((link) => link.addEventListener("click", () => setDrawerState(false)));
   }
 
-  // 3. Interactive Multi-Site Hero Showcase Switcher
-  const stageImg = document.getElementById("heroStageImg");
-  const stageUrl = document.getElementById("heroStageUrl");
-  const stageCat = document.getElementById("heroStageCat");
-  const stageTitle = document.getElementById("heroStageTitle");
-  const tabs = document.querySelectorAll(".showcase-tab");
-  const flankCards = document.querySelectorAll(".site-card-flank");
+  // 3. PC & Mobile Horizontal Swipe Carousel Controller
+  const carouselTrack = document.getElementById("carouselTrack");
+  const carouselSlides = Array.from(document.querySelectorAll(".carousel-slide"));
+  const carouselPrev = document.getElementById("carouselPrev");
+  const carouselNext = document.getElementById("carouselNext");
+  const carouselDots = Array.from(document.querySelectorAll(".carousel-dot"));
+  const showcaseTabs = Array.from(document.querySelectorAll(".showcase-tab"));
 
-  const switchDesign = (key) => {
-    const data = DESIGN_SHOWCASE[key];
-    if (!data || !stageImg) return;
+  let currentSlide = 0;
 
-    stageImg.classList.add("is-swapping");
-    setTimeout(() => {
-      stageImg.src = data.img;
-      stageImg.alt = data.alt;
-      stageImg.classList.toggle("is-jp-mockup", Boolean(data.isJpMockup));
-      if (stageUrl) stageUrl.textContent = data.url;
-      if (stageCat) stageCat.textContent = data.cat;
-      if (stageTitle) stageTitle.textContent = data.title;
-      stageImg.classList.remove("is-swapping");
-    }, 150);
-
-    tabs.forEach((tab) => {
-      const active = tab.dataset.switch === key;
+  const setActiveUI = (index) => {
+    currentSlide = index;
+    carouselSlides.forEach((slide, i) => {
+      slide.classList.toggle("is-active", i === index);
+    });
+    carouselDots.forEach((dot, i) => {
+      dot.classList.toggle("is-active", i === index);
+    });
+    showcaseTabs.forEach((tab, i) => {
+      const active = i === index;
       tab.classList.toggle("is-active", active);
       tab.setAttribute("aria-selected", String(active));
     });
   };
 
-  tabs.forEach((tab) => {
-    tab.addEventListener("click", () => switchDesign(tab.dataset.switch));
-  });
+  const scrollToSlide = (index, smooth = true) => {
+    if (!carouselTrack || carouselSlides.length === 0) return;
+    const total = carouselSlides.length;
+    const targetIdx = ((index % total) + total) % total;
+    const slide = carouselSlides[targetIdx];
+    const targetLeft =
+      slide.offsetLeft - (carouselTrack.clientWidth - slide.offsetWidth) / 2;
 
-  flankCards.forEach((card) => {
-    card.addEventListener("click", () => switchDesign(card.dataset.designId));
-  });
+    carouselTrack.scrollTo({
+      left: Math.max(0, targetLeft),
+      behavior: smooth ? "smooth" : "auto"
+    });
+    setActiveUI(targetIdx);
+  };
+
+  if (carouselTrack && carouselSlides.length > 0) {
+    // Arrows
+    carouselPrev?.addEventListener("click", () => scrollToSlide(currentSlide - 1));
+    carouselNext?.addEventListener("click", () => scrollToSlide(currentSlide + 1));
+
+    // Dots & Tabs
+    carouselDots.forEach((dot) => {
+      dot.addEventListener("click", () => {
+        scrollToSlide(parseInt(dot.dataset.goIndex || "0", 10));
+      });
+    });
+
+    showcaseTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        scrollToSlide(parseInt(tab.dataset.goIndex || "0", 10));
+      });
+    });
+
+    // Clicking an adjacent peeking slide brings it to center
+    carouselSlides.forEach((slide, i) => {
+      slide.addEventListener("click", (e) => {
+        if (i !== currentSlide) {
+          e.preventDefault();
+          scrollToSlide(i);
+        }
+      });
+    });
+
+    // Sync active slide while swiping / scrolling horizontally
+    let scrollTick = null;
+    const detectCenteredSlide = () => {
+      const trackCenter = carouselTrack.scrollLeft + carouselTrack.clientWidth / 2;
+      let closestIdx = 0;
+      let minDist = Infinity;
+      carouselSlides.forEach((slide, i) => {
+        const slideCenter = slide.offsetLeft + slide.offsetWidth / 2;
+        const dist = Math.abs(trackCenter - slideCenter);
+        if (dist < minDist) {
+          minDist = dist;
+          closestIdx = i;
+        }
+      });
+      setActiveUI(closestIdx);
+    };
+
+    carouselTrack.addEventListener(
+      "scroll",
+      () => {
+        if (scrollTick) cancelAnimationFrame(scrollTick);
+        scrollTick = requestAnimationFrame(detectCenteredSlide);
+      },
+      { passive: true }
+    );
+
+    // Desktop mouse drag-to-scroll support
+    let isPointerDown = false;
+    let startX = 0;
+    let startScrollLeft = 0;
+    let dragged = false;
+
+    carouselTrack.addEventListener("mousedown", (e) => {
+      if (e.target.closest("a, button")) return;
+      isPointerDown = true;
+      dragged = false;
+      startX = e.pageX;
+      startScrollLeft = carouselTrack.scrollLeft;
+      carouselTrack.classList.add("is-dragging");
+    });
+
+    window.addEventListener("mousemove", (e) => {
+      if (!isPointerDown) return;
+      const dx = e.pageX - startX;
+      if (Math.abs(dx) > 6) dragged = true;
+      carouselTrack.scrollLeft = startScrollLeft - dx * 1.15;
+    });
+
+    window.addEventListener("mouseup", () => {
+      if (!isPointerDown) return;
+      isPointerDown = false;
+      carouselTrack.classList.remove("is-dragging");
+      if (dragged) {
+        detectCenteredSlide();
+        scrollToSlide(currentSlide, true);
+      }
+    });
+
+    // Keyboard navigation when carousel is focused
+    carouselTrack.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") {
+        e.preventDefault();
+        scrollToSlide(currentSlide + 1);
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        scrollToSlide(currentSlide - 1);
+      }
+    });
+
+    // Keep centered slide aligned on resize
+    window.addEventListener("resize", () => scrollToSlide(currentSlide, false));
+    // Ensure slide 0 starts cleanly centered
+    scrollToSlide(0, false);
+  }
 
   // 4. Always-Visible LINE CTA Handler & Modal
   const lineModal = document.getElementById("lineModal");

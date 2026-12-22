@@ -151,127 +151,206 @@
           </p>
         </div>
 
-        <!-- Layered Multi-Site Visual Gallery Stage (Studio-style collage) -->
-        <div class="showcase-collage-wrap" aria-label="業種別デザイン案ギャラリー">
-          <!-- Decorative Floating Accents (referencing airy Studio aesthetic) -->
+        <!-- PC & Mobile Horizontal Swipe Carousel Stage -->
+        <div class="showcase-carousel-wrap" aria-label="業種別デザイン案カルーセル">
+          <!-- Decorative Floating Accents -->
           <div class="collage-deco deco-blue-sq" aria-hidden="true"></div>
           <div class="collage-deco deco-glass-sq" aria-hidden="true"></div>
-          <div class="collage-deco deco-blue-sm" aria-hidden="true"></div>
 
-          <div class="collage-stage" id="collageStage">
-            <!-- Far Left: Personal Gym -->
-            <button
-              type="button"
-              class="site-card site-card-flank flank-left-far is-jp-mockup"
-              data-design-id="fitness"
-              aria-label="パーソナルジムのデザイン案を前面に表示"
-            >
-              <span class="site-card-tag">パーソナルジム</span>
-              <img
-                src="./assets/images/design-fitness.jpg"
-                alt="パーソナルジム（FORM）の日本語ホームページ制作サンプル"
-                loading="eager"
-              />
+          <div class="carousel-viewport-shell">
+            <button type="button" class="carousel-nav carousel-prev" id="carouselPrev" aria-label="前のデザイン案を見る">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
             </button>
 
-            <!-- Inner Left: Hair Salon -->
-            <button
-              type="button"
-              class="site-card site-card-flank flank-left-near is-jp-mockup"
-              data-design-id="salon"
-              aria-label="美容室のデザイン案を前面に表示"
-            >
-              <span class="site-card-tag">美容室</span>
-              <img
-                src="./assets/images/design-salon.jpg"
-                alt="美容室（SUI HAIR）の日本語ホームページ制作サンプル"
-                loading="eager"
-              />
-            </button>
-
-            <!-- Inner Right: Cafe -->
-            <button
-              type="button"
-              class="site-card site-card-flank flank-right-near is-jp-mockup"
-              data-design-id="cafe"
-              aria-label="カフェのデザイン案を前面に表示"
-            >
-              <span class="site-card-tag">カフェ</span>
-              <img
-                src="./assets/images/design-cafe.jpg"
-                alt="カフェ（komorebi coffee）の日本語ホームページ制作サンプル"
-                loading="eager"
-              />
-            </button>
-
-            <!-- Far Right: Dental Clinic -->
-            <button
-              type="button"
-              class="site-card site-card-flank flank-right-far is-jp-mockup"
-              data-design-id="clinic"
-              aria-label="歯科クリニックのデザイン案を前面に表示"
-            >
-              <span class="site-card-tag">歯科クリニック</span>
-              <img
-                src="./assets/images/design-clinic.jpg"
-                alt="歯科クリニック（ひかり歯科）の日本語ホームページ制作サンプル"
-                loading="eager"
-              />
-            </button>
-
-            <!-- CENTER FRONT MAIN BROWSER WINDOW (Default: Hotel-like Luxury Real Estate) -->
-            <div class="hero-browser-window" id="heroBrowserWindow">
-              <div class="browser-chrome">
-                <div class="browser-dots" aria-hidden="true">
-                  <span></span><span></span><span></span>
-                </div>
-                <div class="browser-url-bar" id="heroStageUrl">
-                  the-residence.jp — ホテルライク不動産紹介デザイン案
-                </div>
-                <div class="browser-pill" id="heroStageBadge">デザイン案イメージ</div>
-              </div>
-              <div class="browser-viewport">
-                <img
-                  id="heroStageImg"
-                  src="./assets/images/design-realestate.jpg"
-                  alt="ホテルライクな不動産紹介ホームページのデザイン案"
-                  width="1280"
-                  height="720"
-                  loading="eager"
-                />
-                <div class="browser-caption-bar">
-                  <div>
-                    <span class="bc-cat" id="heroStageCat">ホテルライク不動産・建築</span>
-                    <strong class="bc-title" id="heroStageTitle">上質なホテルライク空間を魅せる高級不動産サイト</strong>
+            <div class="carousel-track" id="carouselTrack" tabindex="0" aria-label="ホームページデザイン案一覧（横スクロール可能）">
+              <!-- Slide 1: Hotel-like Luxury Real Estate -->
+              <article class="carousel-slide is-active" data-slide-index="0" data-design-id="realestate">
+                <div class="hero-browser-window">
+                  <div class="browser-chrome">
+                    <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <div class="browser-url-bar">the-residence.jp — ホテルライク不動産紹介</div>
+                    <div class="browser-pill">01 / 05</div>
                   </div>
-                  <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="bc-cta" data-line-cta>
-                    こんなデザインで見本をもらう →
-                  </a>
+                  <div class="browser-viewport">
+                    <img
+                      src="./assets/images/design-realestate.jpg"
+                      alt="ホテルライクな不動産紹介ホームページのデザイン案"
+                      width="1280"
+                      height="720"
+                      loading="eager"
+                    />
+                    <div class="browser-caption-bar">
+                      <div>
+                        <span class="bc-cat">ホテルライク不動産・建築</span>
+                        <strong class="bc-title">上質なホテルライク空間を魅せる高級不動産サイト</strong>
+                      </div>
+                      <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="bc-cta" data-line-cta>
+                        この雰囲気で見本をもらう →
+                      </a>
+                    </div>
+                  </div>
                 </div>
-              </div>
+              </article>
+
+              <!-- Slide 2: Personal Gym -->
+              <article class="carousel-slide" data-slide-index="1" data-design-id="fitness">
+                <div class="hero-browser-window">
+                  <div class="browser-chrome">
+                    <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <div class="browser-url-bar">form-training.jp — パーソナルジム制作サンプル</div>
+                    <div class="browser-pill">02 / 05</div>
+                  </div>
+                  <div class="browser-viewport">
+                    <img
+                      class="is-jp-mockup"
+                      src="./assets/images/design-fitness.jpg"
+                      alt="パーソナルジム（FORM）の日本語ホームページ制作サンプル"
+                      width="1200"
+                      height="1200"
+                      loading="eager"
+                    />
+                    <div class="browser-caption-bar">
+                      <div>
+                        <span class="bc-cat">パーソナルジム・フィットネス</span>
+                        <strong class="bc-title">一歩を後押しする力強いパーソナルジムWebデザイン</strong>
+                      </div>
+                      <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="bc-cta" data-line-cta>
+                        この雰囲気で見本をもらう →
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 3: Hair Salon -->
+              <article class="carousel-slide" data-slide-index="2" data-design-id="salon">
+                <div class="hero-browser-window">
+                  <div class="browser-chrome">
+                    <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <div class="browser-url-bar">sui-hair.jp — 美容室制作サンプル</div>
+                    <div class="browser-pill">03 / 05</div>
+                  </div>
+                  <div class="browser-viewport">
+                    <img
+                      class="is-jp-mockup"
+                      src="./assets/images/design-salon.jpg"
+                      alt="美容室（SUI HAIR）の日本語ホームページ制作サンプル"
+                      width="1200"
+                      height="1200"
+                      loading="eager"
+                    />
+                    <div class="browser-caption-bar">
+                      <div>
+                        <span class="bc-cat">美容室・ヘアサロン</span>
+                        <strong class="bc-title">似合わせとサロンの空気感が伝わる美容室Webデザイン</strong>
+                      </div>
+                      <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="bc-cta" data-line-cta>
+                        この雰囲気で見本をもらう →
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 4: Cafe -->
+              <article class="carousel-slide" data-slide-index="3" data-design-id="cafe">
+                <div class="hero-browser-window">
+                  <div class="browser-chrome">
+                    <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <div class="browser-url-bar">komorebi-coffee.jp — カフェ制作サンプル</div>
+                    <div class="browser-pill">04 / 05</div>
+                  </div>
+                  <div class="browser-viewport">
+                    <img
+                      class="is-jp-mockup"
+                      src="./assets/images/design-cafe.jpg"
+                      alt="カフェ（komorebi coffee）の日本語ホームページ制作サンプル"
+                      width="1200"
+                      height="1200"
+                      loading="eager"
+                    />
+                    <div class="browser-caption-bar">
+                      <div>
+                        <span class="bc-cat">カフェ・飲食店</span>
+                        <strong class="bc-title">居心地とメニューの魅力まで伝わるカフェWebデザイン</strong>
+                      </div>
+                      <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="bc-cta" data-line-cta>
+                        この雰囲気で見本をもらう →
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 5: Dental Clinic -->
+              <article class="carousel-slide" data-slide-index="4" data-design-id="clinic">
+                <div class="hero-browser-window">
+                  <div class="browser-chrome">
+                    <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <div class="browser-url-bar">hikari-dental.jp — 歯科クリニック制作サンプル</div>
+                    <div class="browser-pill">05 / 05</div>
+                  </div>
+                  <div class="browser-viewport">
+                    <img
+                      class="is-jp-mockup"
+                      src="./assets/images/design-clinic.jpg"
+                      alt="歯科クリニック（ひかり歯科）の日本語ホームページ制作サンプル"
+                      width="1200"
+                      height="1200"
+                      loading="eager"
+                    />
+                    <div class="browser-caption-bar">
+                      <div>
+                        <span class="bc-cat">歯科クリニック・医院</span>
+                        <strong class="bc-title">はじめての方も予約しやすい安心感あるクリニックデザイン</strong>
+                      </div>
+                      <a href="https://lin.ee/83sn7WB" target="_blank" rel="noopener noreferrer" class="bc-cta" data-line-cta>
+                        この雰囲気で見本をもらう →
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </article>
             </div>
+
+            <button type="button" class="carousel-nav carousel-next" id="carouselNext" aria-label="次のデザイン案を見る">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Progress Dots + Swipe Hint -->
+          <div class="carousel-dots" id="carouselDots" aria-label="スライド切り替え">
+            <button type="button" class="carousel-dot is-active" data-go-index="0" aria-label="1枚目：ホテルライク不動産"></button>
+            <button type="button" class="carousel-dot" data-go-index="1" aria-label="2枚目：パーソナルジム"></button>
+            <button type="button" class="carousel-dot" data-go-index="2" aria-label="3枚目：美容室"></button>
+            <button type="button" class="carousel-dot" data-go-index="3" aria-label="4枚目：カフェ"></button>
+            <button type="button" class="carousel-dot" data-go-index="4" aria-label="5枚目：歯科クリニック"></button>
           </div>
 
           <!-- Interactive Industry Switcher Tabs -->
           <div class="showcase-tabs" role="tablist" aria-label="デザイン案を切り替え">
-            <button type="button" class="showcase-tab is-active" data-switch="realestate" role="tab" aria-selected="true">
+            <button type="button" class="showcase-tab is-active" data-go-index="0" role="tab" aria-selected="true">
               ホテルライク不動産
             </button>
-            <button type="button" class="showcase-tab" data-switch="fitness" role="tab" aria-selected="false">
+            <button type="button" class="showcase-tab" data-go-index="1" role="tab" aria-selected="false">
               パーソナルジム
             </button>
-            <button type="button" class="showcase-tab" data-switch="salon" role="tab" aria-selected="false">
+            <button type="button" class="showcase-tab" data-go-index="2" role="tab" aria-selected="false">
               美容室
             </button>
-            <button type="button" class="showcase-tab" data-switch="cafe" role="tab" aria-selected="false">
+            <button type="button" class="showcase-tab" data-go-index="3" role="tab" aria-selected="false">
               カフェ
             </button>
-            <button type="button" class="showcase-tab" data-switch="clinic" role="tab" aria-selected="false">
+            <button type="button" class="showcase-tab" data-go-index="4" role="tab" aria-selected="false">
               歯科クリニック
             </button>
           </div>
           <p class="showcase-hint">
-            ↑ タブや左右のサイトをクリックしてデザイン案を切り替えられます。あなたの業種に合わせたオリジナル見本を無料で作成します。
+            ← 左右にスワイプ・矢印クリックで他のホームページデザイン案をご覧いただけます →
           </p>
         </div>
       </div>
