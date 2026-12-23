@@ -474,9 +474,9 @@ body.is-locked .floating-line-dock {
   height: 42px;
   border-radius: 50%;
   overflow: hidden;
-  background: #f4efe6;
-  border: 1px solid rgba(140, 103, 44, 0.25);
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+  background: #0b0d12;
+  border: 1px solid rgba(216, 181, 114, 0.5);
+  box-shadow: 0 3px 10px rgba(11, 13, 18, 0.2);
 }
 
 .brand-mark-img img {
