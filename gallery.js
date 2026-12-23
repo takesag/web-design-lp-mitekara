@@ -2,7 +2,7 @@
    MITEKARA WEB — Design Catalog Gallery Scripts (40 Designs)
    ========================================================================== */
 
-const ASSET_VERSION = "20261223";
+const ASSET_VERSION = "20261223b";
 const withVer = (url) => `${url}?v=${ASSET_VERSION}`;
 
 const LINE_OFFICIAL_URL = "https://lin.ee/83sn7WB";
@@ -72,49 +72,17 @@ async function computeSha256Hex(text) {
 }
 
 const CATALOG_ITEMS = [
-  // === 特選・新作ハイクオリティ＆ラグジュアリー（10点） ===
-  { no: "01", title: "ホテルライク高級不動産｜都会の邸宅を魅せるデザイン", cat: "ホテルライク・不動産", tags: ["luxury", "architecture"], img: "./assets/gallery/lux-01-realestate.jpg", featured: "人気No.1", square: false },
+  // === MITEKARA WEB オリジナル特選デザイン見本（10点・随時追加） ===
+  { no: "01", title: "ホテルライク高級不動産｜都会の邸宅を魅せるデザイン", cat: "ホテルライク・不動産", tags: ["luxury"], img: "./assets/gallery/lux-01-realestate.jpg", featured: "人気No.1", square: false },
   { no: "02", title: "プライベートサウナ＆スパ｜静寂と高級感のダークWebデザイン", cat: "ホテルライク・スパ", tags: ["luxury", "beauty"], img: "./assets/gallery/new-01-sauna.png", featured: "NEW", square: false },
   { no: "03", title: "高級割烹・モダンダイニング｜縦書き明朝で魅せる和モダン", cat: "ホテルライク・飲食", tags: ["luxury", "food"], img: "./assets/gallery/new-02-dining.png", featured: "NEW", square: false },
-  { no: "04", title: "高級注文住宅・別荘建築｜光と余白の建築エディトリアル", cat: "ホテルライク・建築", tags: ["luxury", "architecture"], img: "./assets/gallery/new-03-villa.png", featured: "NEW", square: false },
-  { no: "05", title: "DX・経営コンサル法人｜知性と実装力を伝えるBtoBサイト", cat: "法人・コンサル", tags: ["luxury", "business"], img: "./assets/gallery/new-04-corporate.png", featured: "NEW", square: false },
+  { no: "04", title: "高級注文住宅・別荘建築｜光と余白の建築エディトリアル", cat: "ホテルライク・建築", tags: ["luxury"], img: "./assets/gallery/new-03-villa.png", featured: "NEW", square: false },
+  { no: "05", title: "DX・経営コンサル法人｜知性と実装力を伝えるBtoBサイト", cat: "法人・コンサル", tags: ["business"], img: "./assets/gallery/new-04-corporate.png", featured: "NEW", square: false },
   { no: "06", title: "表参道エステ・肌質改善サロン｜アーチ窓と自然光の上質設計", cat: "ホテルライク・美容", tags: ["luxury", "beauty"], img: "./assets/gallery/new-05-esthetic.png", featured: "NEW", square: false },
-  { no: "07", title: "ブティックジム｜ダーク空間×力強いタイポグラフィ", cat: "フィットネス・ジム", tags: ["luxury", "beauty"], img: "./assets/gallery/lux-02-fitness.jpg", featured: "特選", square: false },
-  { no: "08", title: "青山ヘアサロン｜ファッション誌のような余白と透明感", cat: "美容室・サロン", tags: ["luxury", "beauty"], img: "./assets/gallery/lux-03-salon.jpg", featured: "特選", square: false },
-  { no: "09", title: "アルチザンカフェ＆ビストロ｜温もりある世界観の店舗サイト", cat: "カフェ・飲食", tags: ["luxury", "food"], img: "./assets/gallery/lux-04-cafe.jpg", featured: "特選", square: false },
-  { no: "10", title: "美容皮膚科・ウェルネスクリニック｜大理石調の清潔感デザイン", cat: "美容医療・クリニック", tags: ["luxury", "business"], img: "./assets/gallery/lux-05-clinic.jpg", featured: "特選", square: false },
-
-  // === 全30業種 日本語サンプルコレクション ===
-  { no: "11", title: "パーソナルジム｜一歩を後押しするWebデザイン", cat: "ジム・フィットネス", tags: ["beauty"], img: "./assets/gallery/cc-24.jpg", square: true },
-  { no: "12", title: "美容室｜似合わせが伝わるWebデザイン", cat: "美容室・サロン", tags: ["beauty"], img: "./assets/gallery/cc-21.jpg", square: true },
-  { no: "13", title: "カフェ｜居心地まで伝わるWebデザイン", cat: "カフェ・飲食", tags: ["food"], img: "./assets/gallery/cc-16.jpg", square: true },
-  { no: "14", title: "歯科クリニック｜安心感を伝えるWebデザイン", cat: "クリニック・医院", tags: ["business"], img: "./assets/gallery/cc-22.jpg", square: true },
-  { no: "15", title: "旅館・温泉｜滞在を想像させるWebデザイン", cat: "ホテルライク・宿泊", tags: ["luxury", "food"], img: "./assets/gallery/cc-23.jpg", square: true },
-  { no: "16", title: "ブライダル｜特別な一日を描くWebデザイン", cat: "ブライダル・高級", tags: ["luxury", "business"], img: "./assets/gallery/cc-29.jpg", square: true },
-  { no: "17", title: "建築設計事務所｜写真と余白で魅せるWebデザイン", cat: "建築・設計", tags: ["luxury", "architecture"], img: "./assets/gallery/cc-01.jpg", square: true },
-  { no: "18", title: "不動産｜街の魅力から探せるWebデザイン", cat: "不動産", tags: ["architecture"], img: "./assets/gallery/cc-26.jpg", square: true },
-  { no: "19", title: "和食店｜季節の一皿が主役のWebデザイン", cat: "和食・飲食", tags: ["food"], img: "./assets/gallery/cc-17.jpg", square: true },
-  { no: "20", title: "ネイルサロン｜やわらかな雰囲気のWebデザイン", cat: "美容・サロン", tags: ["beauty"], img: "./assets/gallery/cc-18.jpg", square: true },
-  { no: "21", title: "ベーカリー｜焼きたてが伝わるWebデザイン", cat: "飲食・ベーカリー", tags: ["food"], img: "./assets/gallery/cc-27.jpg", square: true },
-  { no: "22", title: "多言語の店舗HP｜4か国語で伝わるWebデザイン", cat: "インバウンド・店舗", tags: ["food", "business"], img: "./assets/gallery/cc-20.jpg", square: true },
-  { no: "23", title: "士業・事務所｜信頼感を伝えるWebデザイン", cat: "士業・法人", tags: ["business"], img: "./assets/gallery/cc-19.jpg", square: true },
-  { no: "24", title: "店舗内装｜雑誌のように魅せるWebデザイン", cat: "建築・内装", tags: ["architecture"], img: "./assets/gallery/cc-05.jpg", square: true },
-  { no: "25", title: "住宅リノベ｜暮らしに寄り添うWebデザイン", cat: "不動産・リノベ", tags: ["architecture"], img: "./assets/gallery/cc-13.jpg", square: true },
-  { no: "26", title: "建材ショールーム｜素材が主役のWebデザイン", cat: "建築・ショールーム", tags: ["architecture"], img: "./assets/gallery/cc-15.jpg", square: true },
-  { no: "27", title: "花屋｜季節の花が主役のWebデザイン", cat: "店舗・フラワー", tags: ["business"], img: "./assets/gallery/cc-25.jpg", square: true },
-  { no: "28", title: "ペットサロン｜やさしく楽しいWebデザイン", cat: "店舗・ペット", tags: ["beauty", "business"], img: "./assets/gallery/cc-28.jpg", square: true },
-  { no: "29", title: "保育園｜毎日の様子が伝わるWebデザイン", cat: "教育・施設", tags: ["business"], img: "./assets/gallery/cc-30.jpg", square: true },
-  { no: "30", title: "造園会社｜緑と光を感じるWebデザイン", cat: "建築・造園", tags: ["architecture"], img: "./assets/gallery/cc-08.jpg", square: true },
-  { no: "31", title: "左官・木工｜手仕事を伝えるWebデザイン", cat: "建築・職人", tags: ["architecture"], img: "./assets/gallery/cc-03.jpg", square: true },
-  { no: "32", title: "建設会社の採用｜人が主役のWebデザイン", cat: "法人・採用サイト", tags: ["architecture", "business"], img: "./assets/gallery/cc-06.jpg", square: true },
-  { no: "33", title: "外壁塗装｜色選びを楽しむWebデザイン", cat: "建築・リフォーム", tags: ["architecture"], img: "./assets/gallery/cc-07.jpg", square: true },
-  { no: "34", title: "設備会社｜困りごとから探せるWebデザイン", cat: "工事・サービス", tags: ["architecture"], img: "./assets/gallery/cc-04.jpg", square: true },
-  { no: "35", title: "電気工事会社｜ブルーが映えるWebデザイン", cat: "工事・法人", tags: ["architecture"], img: "./assets/gallery/cc-09.jpg", square: true },
-  { no: "36", title: "屋根工事会社｜構造を見せるWebデザイン", cat: "工事・建築", tags: ["architecture"], img: "./assets/gallery/cc-10.jpg", square: true },
-  { no: "37", title: "鉄骨・金属加工｜質感で魅せるWebデザイン", cat: "製造・法人", tags: ["architecture", "business"], img: "./assets/gallery/cc-11.jpg", square: true },
-  { no: "38", title: "防水工事｜相談しやすいWebデザイン", cat: "工事・メンテナンス", tags: ["architecture"], img: "./assets/gallery/cc-12.jpg", square: true },
-  { no: "39", title: "看板・サイン会社｜大胆なWebデザイン", cat: "制作・サイン", tags: ["architecture", "business"], img: "./assets/gallery/cc-14.jpg", square: true },
-  { no: "40", title: "解体・土木会社｜力強いWebデザイン", cat: "建設・土木", tags: ["architecture"], img: "./assets/gallery/cc-02.jpg", square: true }
+  { no: "07", title: "ブティックジム｜ダーク空間×力強いタイポグラフィ", cat: "フィットネス・ジム", tags: ["beauty"], img: "./assets/gallery/lux-02-fitness.jpg", featured: "特選", square: false },
+  { no: "08", title: "青山ヘアサロン｜ファッション誌のような余白と透明感", cat: "美容室・サロン", tags: ["beauty"], img: "./assets/gallery/lux-03-salon.jpg", featured: "特選", square: false },
+  { no: "09", title: "アルチザンカフェ＆ビストロ｜温もりある世界観の店舗サイト", cat: "カフェ・飲食", tags: ["food"], img: "./assets/gallery/lux-04-cafe.jpg", featured: "特選", square: false },
+  { no: "10", title: "美容皮膚科・ウェルネスクリニック｜大理石調の清潔感デザイン", cat: "美容医療・クリニック", tags: ["business", "beauty"], img: "./assets/gallery/lux-05-clinic.jpg", featured: "特選", square: false }
 ];
 
 document.addEventListener("DOMContentLoaded", () => {

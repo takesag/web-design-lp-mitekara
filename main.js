@@ -72,49 +72,6 @@ async function computeSha256Hex(text) {
   return sha256Fallback(text);
 }
 
-const DESIGN_SHOWCASE = {
-  realestate: {
-    img: "./assets/images/design-realestate.jpg",
-    url: "the-residence.jp — ホテルライク不動産紹介デザイン案",
-    cat: "ホテルライク不動産・建築",
-    title: "上質なホテルライク空間を魅せる高級不動産サイト",
-    alt: "ホテルライクな不動産紹介ホームページのデザイン案",
-    isJpMockup: false
-  },
-  fitness: {
-    img: "./assets/images/design-fitness.jpg",
-    url: "form-training.jp — パーソナルジム制作サンプル",
-    cat: "パーソナルジム・フィットネス",
-    title: "一歩を後押しする力強いパーソナルジムWebデザイン",
-    alt: "パーソナルジム（FORM）の日本語ホームページ制作サンプル",
-    isJpMockup: true
-  },
-  salon: {
-    img: "./assets/images/design-salon.jpg",
-    url: "sui-hair.jp — 美容室制作サンプル",
-    cat: "美容室・ヘアサロン",
-    title: "似合わせとサロンの空気感が伝わる美容室Webデザイン",
-    alt: "美容室（SUI HAIR）の日本語ホームページ制作サンプル",
-    isJpMockup: true
-  },
-  cafe: {
-    img: "./assets/images/design-cafe.jpg",
-    url: "komorebi-coffee.jp — カフェ制作サンプル",
-    cat: "カフェ・飲食店",
-    title: "居心地とメニューの魅力まで伝わるカフェWebデザイン",
-    alt: "カフェ（komorebi coffee）の日本語ホームページ制作サンプル",
-    isJpMockup: true
-  },
-  clinic: {
-    img: "./assets/images/design-clinic.jpg",
-    url: "hikari-dental.jp — 歯科クリニック制作サンプル",
-    cat: "歯科クリニック・医院",
-    title: "はじめての方も予約しやすい安心感あるクリニックデザイン",
-    alt: "歯科クリニック（ひかり歯科）の日本語ホームページ制作サンプル",
-    isJpMockup: true
-  }
-};
-
 document.addEventListener("DOMContentLoaded", () => {
   // 0. Password Gate Controller
   const passwordGate = document.getElementById("passwordGate");
