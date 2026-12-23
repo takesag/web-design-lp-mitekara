@@ -2,6 +2,9 @@
    MITEKARA WEB — Design Catalog Gallery Scripts (40 Designs)
    ========================================================================== */
 
+const ASSET_VERSION = "20261223";
+const withVer = (url) => `${url}?v=${ASSET_VERSION}`;
+
 const LINE_OFFICIAL_URL = "https://lin.ee/83sn7WB";
 const PASS_HASH_HEX = "14cbad0759168800ca8861c92f81e34ff883d115eac11c9ac23e929439c21633";
 const PASS_SESSION_KEY = "mitekara_lp_unlocked_v1";
@@ -196,7 +199,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const openModal = (item) => {
     activeItem = item;
     if (dmImg) {
-      dmImg.src = item.img;
+      dmImg.src = withVer(item.img);
       dmImg.alt = item.title;
     }
     if (dmNum) dmNum.textContent = `No.${item.no}`;
@@ -258,7 +261,7 @@ document.addEventListener("DOMContentLoaded", () => {
       card.className = "catalog-card";
       card.innerHTML = `
         <div class="cc-thumb ${item.square ? "is-square" : ""}">
-          <img src="${item.img}" alt="${item.title}" loading="lazy" />
+          <img src="${withVer(item.img)}" alt="${item.title}" loading="lazy" />
           <span class="cc-num">No.${item.no}</span>
           ${item.featured ? `<span class="cc-featured">${item.featured}</span>` : ""}
         </div>
